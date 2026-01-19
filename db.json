@@ -1,0 +1,13 @@
+{
+  "user": {
+    "success": true,
+    "code": 0,
+    "data": {
+      "id": 1,
+      "name": "Mike"
+    }
+  },
+  "profile": {
+    "name": "typicode"
+  }
+}
